@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Gems Casino",
+  "description": "A premium space-themed casino slot game featuring high-fidelity cosmic icons, futuristic cyber borders, a rotating animated space nebula backdrop, and ultra-smooth upward-spinning reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
